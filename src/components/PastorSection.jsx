@@ -3,7 +3,7 @@ import { PlayCircle } from 'lucide-react'
 export default function PastorSection(){
   return (<section className="section pastor"><div className="container pastor-grid">
     <div className="portrait-frame">
-            <img src="/images/pastor-orlando.png" alt="Pastor Orlando" />
+            <img src="/images/pastor-orlando.jpg" alt="Pastor Orlando" />
     </div>
     <div><p className="eyebrow">Our Pastor &amp; Main Teacher</p><h2>Pastor Orlando</h2>
       <p className="lead-gold">Teaching the Word. Transforming Lives. Raising Evangelists.</p>
